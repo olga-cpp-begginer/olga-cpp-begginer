@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm a student. 
+I'm currently studying to become an IT specialist. 
+I'm learning C++, Linux, Git, and a few other interesting technologies.
